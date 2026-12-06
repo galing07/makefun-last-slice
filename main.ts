@@ -1,3 +1,4 @@
+// Last Slice, One Line: the abandoned slice testifies.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
